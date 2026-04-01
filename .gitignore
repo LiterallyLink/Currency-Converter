@@ -1,0 +1,27 @@
+## Build output
+bin/
+obj/
+.claude/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## VS Code
+.vscode/
+
+## Visual Studio
+.vs/
+
+## Rider
+.idea/
+
+## OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+## Cache file generated at runtime
+rates_cache.json
